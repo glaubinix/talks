@@ -17,10 +17,6 @@ footer: ''
 Stephan Vock &nbsp;·&nbsp; @glaubinix
 2026-11-27 &nbsp;·&nbsp; packagist.com
 
-<!--
-Grüezi. I'm Swiss, so you're getting cheese.
--->
-
 ---
 
 <!-- _class: lead -->
@@ -41,12 +37,6 @@ Grüezi. I'm Swiss, so you're getting cheese.
 Composer has **four built-in slices**, and you can bring your own.
 
 <!-- _footer: 'Source: [James Reason, BMJ 2000](https://pmc.ncbi.nlm.nih.gov/articles/PMC1070929/) · [Wikipedia](https://en.wikipedia.org/wiki/Swiss_cheese_model)' -->
-
-<!--
-James Reason, Human Error (1990); the cheese-slice picture popularised in the 1990s.
-Used in aviation, medicine, pandemics.
-"Swiss cheese" in English = Emmentaler. Fitting.
--->
 
 ---
 
@@ -95,10 +85,6 @@ Holes are expected. You just need to know **where they are**.
 
 Everything in this talk works with **Composer 2.11**.
 
-<!--
-Same shape for every policy.
--->
-
 ---
 
 <!-- _class: lead -->
@@ -122,10 +108,6 @@ An abandoned package is the same: the original maintainers are gone.
 Sometimes there's a **suggested replacement** that keeps it alive.
 
 <!-- _footer: 'Sources: [tetedemoine.ch](https://www.tetedemoine.ch/en/infos/history) · [Wikipedia: Bellelay Abbey](https://en.wikipedia.org/wiki/Bellelay_Abbey)' -->
-
-<!--
-Technically Premonstratensian canons, "monks" is the popular wording.
--->
 
 ---
 
@@ -179,11 +161,6 @@ That's the **advisory lifecycle**. A recall names the affected batches, an advis
 
 <!-- _footer: 'Sources: [Hansard, Dec 1987](https://api.parliament.uk/historic-hansard/written-answers/1987/dec/04/swiss-cheese) · [swissinfo.ch](https://www.swissinfo.ch/eng/life-aging/listeria-outbreak-under-control/4548976) · [Wikipedia](https://en.wikipedia.org/wiki/Vacherin_Mont-d%27Or)' -->
 
-<!--
-People died in this outbreak; tell it straight, no punchline here.
-Death count varies by source (30–34), hence "~30".
--->
-
 ---
 
 # The mould rule
@@ -205,13 +182,6 @@ Death count varies by source (30–34), hence "~30".
 ```
 
 <!-- _footer: 'Source: [USDA, Molds on Food](https://www.fsis.usda.gov/sites/default/files/media_file/2021-02/Molds_on_Food.pdf)' -->
-
-<!--
-Defaults: block true, audit fail.
-on-block: false → still report, don't block.
-on-audit: false → still block, stop nagging.
-dev-* is never blocked: nobody recalls your homemade cheese.
--->
 
 ---
 
@@ -251,10 +221,6 @@ That's a **compromised release**: the right package name, malicious contents.
 
 <!-- _footer: 'Source: [House of Switzerland](https://houseofswitzerland.org/swissstories/science-education/science-safeguards-swiss-cheese)' -->
 
-<!--
-Basically a checksum for cheese.
--->
-
 ---
 
 # Malware policy
@@ -271,10 +237,6 @@ Basically a checksum for cheese.
 - **On by default**
 - `block-scope: all` also blocks on **`composer install`**:
   if fake cheese is already in your fridge (lockfile), you still don't eat it
-
-<!--
-Swiss neutrality ends at malware.
--->
 
 ---
 
@@ -323,10 +285,6 @@ Fresh releases are the same.
 - Dev versions (e.g. `dev-main`, `2.x-dev`) are never held back
 - Packages you're not updating keep their locked version
 
-<!--
-"7 days" is the example from the Composer docs, not a default or recommendation. Default is null (off).
--->
-
 ---
 
 # Which date is on the label?
@@ -337,11 +295,6 @@ A version has **two** timestamps:
 - **`published-time`**: when the version **appeared on Packagist**. Can't be faked by the author
 
 Cooldown uses **`published-time`**. The cheesemaker writes the label, the shop knows when it arrived.
-
-<!--
-Repos without published-time (VCS, path, artifact) fall back to `time`.
-Composer repositories must provide published-time when a cooldown is configured, or Composer errors.
--->
 
 <!-- _footer: 'Source: [Composer docs, policy.cooldown](https://getcomposer.org/doc/06-config.md#policy)' -->
 
@@ -365,11 +318,6 @@ Raclette is eaten the second it melts.
 
 - `ignore`: these cheeses never wait
 - `--no-cooldown`: the whole platter straight from the fridge, just this once
-
-<!--
-Measured from published-time on Packagist.
-COMPOSER_POLICY_COOLDOWN_PERIOD=0 to skip for one run.
--->
 
 ---
 
@@ -412,11 +360,6 @@ Custom policies are your **house rules**, published as a list someone maintains.
 - `https://` only
 - `block-scope` defaults to `update`, not `all`
 
-<!--
-Reserved names hint at what's coming: license, maintenance, support...
-Private Packagist plug: centrally managed lists for the whole org.
--->
-
 ---
 
 # Mind the holes
@@ -441,13 +384,6 @@ Every slice has holes. **Stack them.**
 - `--no-blocking`: nothing is blocked, for this command. Midnight-snack mode
 - `COMPOSER_POLICY=0` / `"policy": false`: no blocking **and no audit**. You'll eat anything
 
-<!--
---no-blocking: all policy blocking off (incl. cooldown), only for that one command.
-COMPOSER_POLICY=0 / "policy": false: all enforcement off on update, install AND audit;
-composer audit just warns that policies are disabled and exits 0.
-Env var = per run/machine, "policy": false = committed for the whole team.
--->
-
 <!-- _footer: 'Source: [Composer CLI docs](https://getcomposer.org/doc/03-cli.md)' -->
 
 ---
@@ -456,7 +392,7 @@ Env var = per run/machine, "policy": false = committed for the whole team.
 
 **Composer docs:** [getcomposer.org/doc/06-config.md#policy](https://getcomposer.org/doc/06-config.md#policy)
 
-<!-- TODO: QR code, links to Composer issues/PRs for cooldown -->
+<!-- TODO: links to Composer issues/PRs for cooldown -->
 
 <div style="font-size: 0.5em; line-height: 1.4">
 
@@ -502,6 +438,8 @@ All images via Wikimedia Commons, resized.
 <!-- _class: lead -->
 <!-- _paginate: false -->
 <!-- _footer: '' -->
+
+![bg right:40% w:320](assets/qr-mind-the-holes.svg)
 
 # Thank you
 
