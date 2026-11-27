@@ -146,7 +146,7 @@ Quiet isn't abandoned. A package nobody touched in years is **not** flagged.
 # Slice 2: Security advisories
 ## Vacherin Mont-d'Or
 
-![bg right:40%](assets/vacherin-mont-dor.jpg)
+![bg right:40% fit](assets/vacherin-mont-dor.jpg)
 
 ---
 
@@ -421,7 +421,7 @@ Every slice has holes. **Stack them.**
 - Emmentaler: [Coyau](https://commons.wikimedia.org/wiki/File:Emmental_(fromage)_01.jpg), CC BY-SA 3.0 · [Guy Waterval](https://commons.wikimedia.org/wiki/File:Emmentaler1.JPG), CC BY-SA 4.0
 - Tête de Moine: [Mr Thinktank](https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_Moine.jpg), CC BY 2.0
 - Bellelay Abbey: [Jérémy Toma](https://commons.wikimedia.org/wiki/File:Abbaye_de_Bellelay.jpg), CC BY-SA 4.0
-- Vacherin Mont-d'Or: [Guy Waterval](https://commons.wikimedia.org/wiki/File:Vacherin_Mont_d%27OR1.JPG), CC BY-SA 4.0
+- Vacherin Mont-d'Or: [Guy Waterval](https://commons.wikimedia.org/wiki/File:Vacherin_Mont_d%27OR5.JPG), CC BY-SA 4.0
 - Mouldy cheese: [Creative Tools](https://commons.wikimedia.org/wiki/File:CreativeTools.se_-_PackshotCreator_-_Philadelphia_cheese_with_mold_(6002142018).jpg), CC BY 2.0
 - Alp cheese cellar, Obere Bundalp: [Martin Thurnherr](https://commons.wikimedia.org/wiki/File:Obere_Bundalp_BE_K%C3%A4sekeller_01.jpg), CC BY-SA 4.0
 - Gruyère cellar: [Velatrix](https://commons.wikimedia.org/wiki/File:Cave_d%27affinage_%C3%A0_Gruy%C3%A8res.JPG), CC0
